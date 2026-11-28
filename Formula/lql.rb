@@ -1,25 +1,25 @@
 class Lql < Formula
   desc "Linear Query Language — CLI for Linear optimized for LLM consumption"
   homepage "https://frr.dev"
-  version "1.8.0"
+  version "1.9.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/frr149/lql/releases/download/v1.8.0/lql-aarch64-apple-darwin.tar.xz"
-      sha256 "7027dd1952f71a835cd0376c4d01cba647598ed145bfd2bd86b9bfb98cc5c174"
+      url "https://github.com/frr149/lql/releases/download/v1.9.1/lql-aarch64-apple-darwin.tar.xz"
+      sha256 "a436f87ab3f85c112783036b973971f446a2e5bf63afbd6fec2a3b52687418b5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr149/lql/releases/download/v1.8.0/lql-x86_64-apple-darwin.tar.xz"
-      sha256 "38ed78707c3ab4252a8340f4dd6672a472dc8deb1938ab207126dae55a703493"
+      url "https://github.com/frr149/lql/releases/download/v1.9.1/lql-x86_64-apple-darwin.tar.xz"
+      sha256 "2f2d8d785a11b42f8f5f184138e5e6f466a9aea190df5c12d9fe49d6e14c245f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/frr149/lql/releases/download/v1.8.0/lql-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7bab5aefd5381ddcbdc3fbb442fa8ef33f6ce883a67996a81d259096ffd6d13b"
+      url "https://github.com/frr149/lql/releases/download/v1.9.1/lql-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "12523f9b43a2e123ef7ec491bd5d6e4d5fe14ed531a17a4fe169424ce06d3055"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr149/lql/releases/download/v1.8.0/lql-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3c3bbaaaacd053dc45976a1ee64556510343089a07bbebafa94eb722d0d51676"
+      url "https://github.com/frr149/lql/releases/download/v1.9.1/lql-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ef6089510cced4e185592b549065f06f9d1641af4a3e9a47bc8cdac711998315"
     end
   end
   license "MIT"
@@ -50,10 +50,18 @@ class Lql < Formula
   end
 
   def install
-    bin.install "lql" if OS.mac? && Hardware::CPU.arm?
-    bin.install "lql" if OS.mac? && Hardware::CPU.intel?
-    bin.install "lql" if OS.linux? && Hardware::CPU.arm?
-    bin.install "lql" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "lql"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "lql"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "lql"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "lql"
+    end
 
     install_binary_aliases!
 

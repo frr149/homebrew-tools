@@ -1,25 +1,25 @@
 class Lql < Formula
   desc "Linear Query Language — CLI for Linear optimized for LLM consumption"
   homepage "https://frr.dev"
-  version "1.9.2"
+  version "1.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/frr149/lql/releases/download/v1.9.2/lql-aarch64-apple-darwin.tar.xz"
-      sha256 "32dca7cda662735fa8802112fc63fafceb1c68637f4c19dd8403e74cf1d16b78"
+      url "https://github.com/frr149/lql/releases/download/v1.10.0/lql-aarch64-apple-darwin.tar.xz"
+      sha256 "b405f30562aea94b531fe8a6f2fe33fe9eb716505d8d477a5757012c1cbeb54b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr149/lql/releases/download/v1.9.2/lql-x86_64-apple-darwin.tar.xz"
-      sha256 "03d4078999ec9f7b8cdb3512f50cb33ff048421fa5db3828a1f58d1c89870a32"
+      url "https://github.com/frr149/lql/releases/download/v1.10.0/lql-x86_64-apple-darwin.tar.xz"
+      sha256 "530f24961119abe6f4388a8a80f829ec1f460956f3564f20b64d58dd7f8bb6b4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/frr149/lql/releases/download/v1.9.2/lql-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b8b500ae8ede09d8a9f8d44dc4f16469e7f066c16e3b3a82ee4ced806b9d4aa0"
+      url "https://github.com/frr149/lql/releases/download/v1.10.0/lql-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0dfcbad884fbdb7582b1db11b45c1142f93ea5ed570e81c07224dc70ebb303e1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr149/lql/releases/download/v1.9.2/lql-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8a708199ee37b20254d7ce80e4b78febccd9ed312202c5ce194c07837f04640a"
+      url "https://github.com/frr149/lql/releases/download/v1.10.0/lql-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5e812ad1da22bbff2fc471366c86fe16248ddec2f7a93e5ef6847316c503e371"
     end
   end
   license "MIT"

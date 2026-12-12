@@ -1,25 +1,25 @@
 class Abrevo < Formula
   desc "abrevo: a read-only Brevo (ex-Sendinblue) CLI for agents, with compact TOON output"
   homepage "https://frr.dev"
-  version "0.1.0"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/frr149/abrevo/releases/download/v0.1.0/abrevo-aarch64-apple-darwin.tar.xz"
-      sha256 "80c16f35753328db8efd91aa972dfb54d189e4498b8d35ac4039e211a02c8045"
+      url "https://github.com/frr149/abrevo/releases/download/v0.1.3/abrevo-aarch64-apple-darwin.tar.xz"
+      sha256 "b4535e648cdba1fac1d568a4d889dc47b7da0ee641991a26541c14f0c05f766b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr149/abrevo/releases/download/v0.1.0/abrevo-x86_64-apple-darwin.tar.xz"
-      sha256 "b9ea1496c904746429b8ad40344e8bf4495a8373c5515f3de1af21714bb81df1"
+      url "https://github.com/frr149/abrevo/releases/download/v0.1.3/abrevo-x86_64-apple-darwin.tar.xz"
+      sha256 "6c8f5fc496cfeb75c3edcac1c60cc9d5222edd3bd20fbe2b9dd51d5baf8af9fa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/frr149/abrevo/releases/download/v0.1.0/abrevo-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "dca71a2de9d7f958adfc9792f27872e2d3ec99226ab10f1ea6633ac80c6c6145"
+      url "https://github.com/frr149/abrevo/releases/download/v0.1.3/abrevo-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a1e34ac39243ee95d98d1c92dd5c8fd96c775fd00788fe62136da3a1f6851fb6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr149/abrevo/releases/download/v0.1.0/abrevo-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9f4e505c7d129ca2fcfb8a88133497c15ce82523ab2b6935ce9eec166e59cf6b"
+      url "https://github.com/frr149/abrevo/releases/download/v0.1.3/abrevo-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5fa1f264d3656f4f1c609a718ff2ed667c3d6d7bc3189d3714d7621bbe061efb"
     end
   end
   license "MIT"
